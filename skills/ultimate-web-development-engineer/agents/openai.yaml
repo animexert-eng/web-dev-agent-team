@@ -1,0 +1,6 @@
+interface:
+  display_name: "Ultimate Web Development Engineer"
+  short_description: "Engineer, audit, and improve web projects"
+  default_prompt: "Use $ultimate-web-development-engineer to inspect and improve this web project."
+policy:
+  allow_implicit_invocation: true
